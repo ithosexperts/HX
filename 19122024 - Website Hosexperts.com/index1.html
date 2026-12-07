@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<!-- saved from url=(0069)https://web.archive.org/web/20200813120550/http://www.hosexperts.com/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" async="" src="./index_files/analytics.js.download"></script><script src="./index_files/analytics.js(1).download" type="text/javascript"></script>
+<script type="text/javascript">window.addEventListener('DOMContentLoaded',function(){var v=archive_analytics.values;v.service='wb';v.server_name='wwwb-app29.us.archive.org';v.server_ms=330;archive_analytics.send_pageview({});});</script><script type="text/javascript" src="./index_files/playback.bundle.js.download" charset="utf-8"></script>
+<script type="text/javascript" src="./index_files/wombat.js.download" charset="utf-8"></script>
+<script type="text/javascript">
+  __wm.init("https://web.archive.org/web");
+  __wm.wombat("http://www.hosexperts.com:80/","20200813120550","https://web.archive.org/","web","/_static/",
+	      "1597320350");
+</script>
+<link rel="stylesheet" type="text/css" href="./index_files/banner-styles.css">
+<link rel="stylesheet" type="text/css" href="./index_files/iconochive.css">
+<!-- End Wayback Rewrite JS Include -->
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable = no" name="viewport">
+<title>Hose Xperts, New Delhi (India)</title>
+<link rel="stylesheet" href="./index_files/style.css">
+<link href="./index_files/css" rel="stylesheet">
+
+
+<script type="text/javascript" src="./index_files/jquery.min.js.download"></script>
+<script type="text/javascript">
+$(document).ready(function () {
+    //Disable cut copy paste
+    $('body').bind('cut copy paste', function (e) {
+        e.preventDefault();
+    });
+   
+    //Disable mouse right click
+    $("body").on("contextmenu",function(e){
+        return false;
+    });
+});
+</script>
+<script type="text/javascript" src="./index_files/jquery-1.7.2.min.js.download"></script>
+<script type="text/javascript" src="./index_files/jquery.easing.1.3.js.download"></script>
+<script type="text/javascript" src="./index_files/comman.js.download"></script>
+<script type="text/javascript" src="./index_files/jquery.mCustomScrollbar.min.js.download"></script>
+
+<link rel="stylesheet" href="./index_files/owl.carousel.css">
+<link rel="stylesheet" href="./index_files/response.css">
+<link rel="stylesheet" href="./index_files/owl.theme.css">
+<link rel="stylesheet" href="./index_files/owl.transitions.css">
+<link rel="stylesheet" href="./index_files/jquery.mCustomScrollbar.css">
+<link rel="stylesheet" href="./index_files/animate.css">
+
+<script type="text/javascript" src="./index_files/owl.carousel.js.download"></script>
+<script type="text/javascript" src="./index_files/animate.js.download"></script>
+<script type="text/javascript" src="./index_files/jquery.validate.js.download"></script>
+
+
+<script src="./index_files/sweetalert2.min.js.download"></script>
+
+<link rel="stylesheet" href="./index_files/sweetalert2.min.css">
+
+<!-- Include a polyfill for ES6 Promises (optional) for IE11 and Android browser -->
+<script src="./index_files/core.js.download"></script>
+
+
+<script>
+
+ $(document).ready(function() {
+  $("#frmRegister").validate({
+            rules: {
+			   'name': {required: true},
+			   'email': {
+				   required: true,
+                   email: true,
+			   },
+			   'contact': {
+				    required: true,
+					minlength: 10,
+					maxlength: 10,
+					number: true,
+				   
+			   },
+			   'company': {required: true},
+			   'compnyAddress': {required: true},
+			   //'resume': {required: true},
+			   'message': {required: true}
+			},
+			  submitHandler: function(form) {
+			  form.submit();
+			}
+			
+		});
+	});
+</script>
+<script>
+ $(document).ready(function() {
+	$("#query").validate({
+            rules: {
+			   
+			   'name': {
+				   required: true
+			   },
+			   'contact': {
+				    required: true, 
+					minlength: 10,
+					maxlength: 12,
+					number: true,
+			   }  
+			},
+			  submitHandler: function(form) {
+			  form.submit();
+			}
+			
+	});
+ });
+</script>
+
+<script>
+$(function() {
+	var Accordion = function(el, multiple) {
+		this.el = el || {};
+		this.multiple = multiple || false;
+
+		// Variables privadas
+		var links = this.el.find('.link');
+		// Evento
+		links.on('click', {el: this.el, multiple: this.multiple}, this.dropdown)
+	}
+
+	Accordion.prototype.dropdown = function(e) {
+		var $el = e.data.el;
+			$this = $(this),
+			$next = $this.next();
+
+		$next.slideToggle();
+		$this.parent().toggleClass('open');
+
+		if (!e.data.multiple) {
+			$el.find('.submenu').not($next).slideUp().parent().removeClass('open');
+		};
+	}	
+
+	var accordion = new Accordion($('#accordion'), false);
+});
+</script>
+
+<link rel="stylesheet" href="./index_files/font-awesome.min.css">
+
+
+
+<script>
+
+$(function(){
+
+$( window).scroll(function(){
+	if( $(this).scrollTop() > 200 ){
+   $('.sticky').stop(true,true).css({top :'0'});
+   $('.sticky').addClass('abc');	
+	}
+	else{
+	$('.sticky').stop(true,true).css({top :'-79px'});
+	$('.sticky').removeClass('abc');	
+	}
+	});
+	
+	});
+
+
+$(document).ready(function(){
+
+$('.but_menu').click(function(){
+		var wWidth = $(window).width();
+		if (wWidth > 540){
+			$(".menubar").show().css({'right':45}).stop(true, true).animate({'width':397}, 500, 'easeOutExpo');
+			$('.but_menu').stop(true, true).animate({'right':-397}, 500, 'easeOutExpo');
+			$('.trig').stop(true, true).css({'display':'none'});
+		} 
+	});
+
+	$('.menuclose').click(function(){
+		$(".menubar").stop(true, true).animate({'right':-397}, 500, 'easeOutExpo', function(){
+			$(this).hide()
+		});
+		$('.but_menu').stop(true, true).animate({'right':0}, 500, 'easeOutExpo');
+		$('.trig').delay(1000).stop(true, true).css({'display':'inline-block'}, 500, 'easeOutExpo');
+	});
+	
+	
+	
+	
+	
+	
+	
+	$('.but_srch').click(function(){
+		var wWidth = $(window).width();
+		//if (wWidth > 540){
+			$(".searchbar").show().css({'width':42}).stop(true, true).animate({'width':290}, 500, 'easeOutExpo');
+			$('.but_srch').stop(true, true).animate({'padding-left':18}, 500, 'easeOutExpo');
+		//} 
+	});
+
+	$('.searchclose').click(function(){
+		$(".searchbar").stop(true, true).animate({'width':1}, 500, 'easeOutExpo', function(){
+			$(this).hide()
+		});
+		$('.but_srch').stop(true, true).animate({'padding-left':18}, 500, 'easeOutExpo');
+	});
+
+	
+});
+
+</script>
+
+
+<script>
+$(document).ready(function(){
+
+		$(".forgotbut").click(function () {
+			$(".forgotp").fadeIn("fast");
+		});
+		$(".forclose").click(function () {
+			$(".forgotp").fadeOut("fast");
+		});
+
+
+		$(".enquiry_popup_link").click(function () {
+		$(".enquiryPopup").fadeIn("fast");
+		$(".blackover").fadeIn("fast");
+		});
+		$(".close").click(function () {
+		$(".enquiryPopup").fadeOut("fast");
+		$(".blackover").fadeOut("fast");
+		});
+			
+		$(".request_popup_link").click(function () {
+			$(".requestPopup").fadeIn("fast");
+			$(".blackover1").fadeIn("fast");
+		});
+		$(".close1").click(function () {
+			$(".requestPopup").fadeOut("fast");
+			$(".blackover1").fadeOut("fast");
+		});
+		
+		
+		$('.clickable_div').mouseover( function(){
+		$('.nav_menu').slideDown();
+		})
+		
+		
+		$('.wrap').mouseleave( function(){
+		$('.nav_menu').slideUp();
+		});
+		
+		/* $('.clickable').mouseover( function(){
+		$('.nav_menu').slideDown();
+		}) */
+		$('.wrap2').mouseleave( function(){
+		$('.nav_menu').slideUp();
+		}); 
+		
+	
+				
+});
+
+</script>
+
+
+<script type="text/javascript">
+	$(function(){
+$('.learn_less').hide();	
+$('.learn_toggle').click(function(){	
+$('.learn_less').show();
+$('.learn_more').hide();
+$('.learn_toggle').toggleClass('show');
+$('.learn_toggle_content').slideToggle();	
+});
+$('.learn_less').click(function(){
+$('.learn_less').hide();
+$('.learn_more').show();	
+	
+});
+
+$('.sam_con').not(':first').hide();
+
+$('.nav_menu ul li').mouseover(function(){
+$(this).addClass('active').siblings().removeClass('active');
+	var count = $(this).index();
+	$('.sam_con:eq('+count+')').fadeIn().siblings().hide();
+	});
+
+
+
+
+
+});
+</script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+
+<script async="" src="./index_files/js"></script>
+
+<script>
+
+  window.dataLayer = window.dataLayer || [];
+
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('js', new Date());
+
+ 
+
+  gtag('config', 'UA-111673193-1');
+
+</script>
+
+
+<link type="text/css" media="all" href="./index_files/autoptimize_1dd159b4eefe1ab066921bf269a23dfb.css" rel="stylesheet">
+
+
+<script type="text/javascript" src="./index_files/jquery.js.download"></script>
+<script type="text/javascript" src="./index_files/jquery.easing.min.js.download"></script>
+</head>
+
+<body><!-- BEGIN WAYBACK TOOLBAR INSERT -->
+<style type="text/css">
+body {
+  margin-top:0 !important;
+  padding-top:0 !important;
+  /*min-width:800px !important;*/
+}
+</style>
+<script>__wm.rw(0);</script>
+<div id="wm-ipp-base" lang="en" style="display: block; direction: ltr;">
+</div><div id="donato" style="position:relative;width:100%;">
+  <div id="donato-base">
+    <iframe id="donato-if" src="./index_files/donate.html" scrolling="no" frameborder="0" style="width:100%; height:100%">
+    </iframe>
+  </div>
+</div><script type="text/javascript">
+__wm.bt(650,27,25,2,"web","http://www.hosexperts.com/","20200813120550",1996,"/_static/",["/_static/css/banner-styles.css?v=bsmaklHF","/_static/css/iconochive.css?v=qtvMKcIJ"]);
+  __wm.rw(1);
+</script>
+<!-- END WAYBACK TOOLBAR INSERT -->
+
+<!------ HEADER START ------>
+<div class="sticky" style="top: -79px;">
+<div class="main">
+<!--<div class="left1"><a href="http://www.hosexperts.com/"><img src="http://www.hosexperts.com/public/front/images/logo-sticky.png" alt=""></a></div>-->
+<div class="left1"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/"><img src="./index_files/hosesexper-logo.png" alt=""></a></div>
+<div class="right1">
+<div class="tab">
+<ul class="vish23">
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/">Home</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category" class="clickable_div">Products</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/cmspages/page/about">About Us</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/contact">Contact</a></li>
+</ul>
+<div class="mobile_icon "><img src="./index_files/mobile_icon1.png" alt=""></div>
+<div class="wrap wrap2">
+    <div class="nav_menu">
+    <div class="navg">
+        <ul>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category">Hoses</a></li>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/hose_assemblies">Hose Assemblies</a></li>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/clamps-couplings">Clamps &amp; Couplings</a></li>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/vibration-isolators">Vibration Isolators</a></li>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/rubber-bellow">Rubber Expansion Bellow</a></li>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/vee-belt">Vee Belt</a></li>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/adhesive">Adhesive</a></li>
+            <li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/rubber-sheet">Rubber Sheet</a></li>
+        </ul>
+        <div class="clr"></div>
+    </div>
+
+      <div class="sam">
+                <div class="sam_con"><img src="./index_files/dropdown-pic1.png" alt=""></div>   
+                <div class="sam_con" style="display: none;"><img src="./index_files/dropdown-pic2.png" alt=""></div>   
+                <div class="sam_con" style="display: none;"><img src="./index_files/dropdown-pic3.png" alt=""></div>   
+                <div class="sam_con" style="display: none;"><img src="./index_files/dropdown-pic4.png" alt=""></div>   
+                <div class="sam_con" style="display: none;"><img src="./index_files/dropdown-pic5.png" alt=""></div>   
+                <div class="sam_con" style="display: none;"><img src="./index_files/dropdown-pic6.png" alt=""></div>   
+                <div class="sam_con" style="display: none;"><img src="./index_files/dropdown-pic7.png" alt=""></div>   
+                <div class="sam_con" style="display: none;"><img src="./index_files/dropdown-pic8.png" alt=""></div>        
+     </div>
+        
+      <div class="clr"></div>  
+    </div>
+<div class="clr"></div>    
+</div>
+</div>
+
+<div class="clr"></div>
+</div>
+<div class="clr"></div>
+</div>
+</div>
+
+
+<div class="head">
+<div class="main">
+<div class="logo"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/"><img src="./index_files/logo.png" alt=""></a></div>
+<div class="triger">
+<div class="cal_mail">
+
+<div class="nav menubar" style="display: none; right: -397px; width: 397px;">
+<ul>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/">Home</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category" class="clickable_div">Products</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/cmspages/page/about">About Us</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/contact">Contact</a></li>
+</ul>
+
+<a href="javascript:;" class="menuclose"><img src="./index_files/but_menu_close.png"></a>
+</div>
+
+
+
+
+<a href="javascript:;" class="trig but_menu" style="right: 0px; display: inline-block;"><img src="./index_files/treeger-icon.png" alt=""></a>
+
+<div class="mobile_icon "><img src="./index_files/mobile_icon1.png" alt=""></div>
+
+<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/#" class="search but_srch"><img src="./index_files/search-icon.png" alt=""></a>
+</div>
+
+<div class="searchbar">
+<div class="cont">
+	<form action="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/searchProducts/" method="post" id="serchform">
+		<div class="icon"><a href="javascript:;" id="btnsearchbycountrycitypkg"><img src="./index_files/but_search_icon.png"></a></div>
+		<div class="input"><input type="text" name="search" placeholder="Search" id="searchText"></div>
+		<a href="javascript:;" class="searchclose"><img src="./index_files/but_search_close.png"></a>
+	</form>	
+    <div class="clear"></div>
+	<script>
+		$(document).ready(function(){
+		  $("#btnsearchbycountrycitypkg").click(function(){
+			 $("#serchform").submit();
+		  });
+		});
+	</script>
+</div>
+
+</div>
+
+
+<!--div class="menu"><img src="m-menu.png" alt=""></div-->
+</div>
+<div class="clr"></div>
+</div>
+<div class="clr"></div>
+</div>
+<!------ HEADER END ------>
+
+<!------ mobile menu start ------>
+<div class="mobile_menu_bg"></div>
+<div class="mobile_menu_left"></div>
+<div class="mobile_menu">
+<div class="mobile_menu_close">X</div>
+<div class="clr"></div>
+<div class="logo_menu"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/"><img src="./index_files/logo.png" alt=""></a></div>
+	<ul class="no_menu_scrol mCustomScrollbar _mCS_2 _mCS_1 mCS_no_scrollbar" style="height: 578px;"><div id="mCSB_1" class="mCustomScrollBox mCS-light mCSB_vertical mCSB_inside" style="max-height: none;" tabindex="0"><div id="mCSB_1_container" class="mCSB_container mCS_y_hidden mCS_no_scrollbar_y" style="position:relative; top:0; left:0;" dir="ltr">
+		<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/">Home</a></li>
+		<li><a href="javascript:;" class="menu_click">Products <span class="icon_click"></span></a>
+				<ul>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category"> - Hoses</a></li>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/hose_assemblies"> - Hose Assemblies</a></li>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/clamps-couplings"> - Clamps &amp; Couplings</a></li>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/vibration-isolators"> - Vibration Isolators</a></li>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/rubber-bellow"> - Rubber Bellow</a></li>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/vee-belt"> - Vee Belt</a></li>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/adhesive"> - Adhesive</a></li>
+					<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/rubber-sheet"> - Rubber Sheet</a></li>
+				</ul>
+				<div class="clr"></div>
+		</li>
+		<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/cmspages/page/about">About Us</a></li>
+		<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/contact">Contact</a></li>
+	</div><div id="mCSB_1_scrollbar_vertical" class="mCSB_scrollTools mCSB_1_scrollbar mCS-light mCSB_scrollTools_vertical" style="display: none;"><div class="mCSB_draggerContainer" style=""><div id="mCSB_1_dragger_vertical" class="mCSB_dragger" style="position: absolute; min-height: 30px; height: 0px; top: 0px;" oncontextmenu="return false;"><div class="mCSB_dragger_bar" style="line-height: 30px;"></div></div><div class="mCSB_draggerRail"></div></div></div></div></ul>
+</div>
+
+<!------ mobile menu end ------>
+
+<script>
+$(document).ready(function(){
+	$('.mobile_icon').on('click', function(){
+		$('.mobile_menu_bg').fadeIn(function(){
+			$('.mobile_menu, .mobile_menu_left').animate({'left':'0px'});
+		});
+	});
+	
+	$('.mobile_menu_close, .mobile_menu_bg').on('click', function(){
+		$('.mobile_menu, .mobile_menu_left').animate({'left':'-276px'},function(){
+			$('.mobile_menu_bg').fadeOut();
+		});
+	});
+	
+	$('.mobile_menu ul li a.menu_click').on('click', function(){
+		$(this).toggleClass('icon_active')
+		$(this).parent().children('ul').slideToggle();
+	});
+	
+});
+</script>
+
+
+<div class="callbox">
+<div><a href="javascript:;" class="request_popup_link"><img src="./index_files/call-icon.jpg" alt=""></a></div>
+<div><a href="javascript:;" class="enquiry_popup_link"><img src="./index_files/query-icon.jpg" alt=""></a></div>
+</div>
+
+
+
+
+
+
+
+
+<!-- Header -->
+ 
+<!-- Header -->
+
+<!-- Main Content -->
+<!------ BANNER START ------>
+<div class="banner" id="section1" style="height: 698px; width: 1519px;">
+
+<div id="owl-demo1" class="owl-carousel owl-theme desktop_vew" style="opacity: 1; display: block;">
+						<div class="owl-wrapper-outer"><div class="owl-wrapper" style="width: 15190px; left: 0px; display: block; transition: all 0ms ease 0s; transform: translate3d(0px, 0px, 0px); transform-origin: 759.5px center; perspective-origin: 759.5px center;"><div class="owl-item" style="width: 1519px;"><div class="item">		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/hydraulic"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/images/banner/151296908720171211.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div></a>
+		
+		<div class="caption">
+		<h1>HYDRAULIC</h1>
+		</div>
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/food_and_pharma"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/images/banner/150753546720171009.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div></a>
+		
+		<div class="caption">
+		<h1>FOOD &amp; PHARMA</h1>
+		</div>
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/material_handling"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/images/banner/150752773520171009.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div></a>
+		
+		<div class="caption">
+		<h1>MATERIAL HANDLING</h1>
+		</div>
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/clamps-couplings"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/images/banner/150753548020171009.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div></a>
+		
+		<div class="caption">
+		<h1>Clamps &amp; Couplings</h1>
+		</div>
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/duct_and_vaccum"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/images/banner/150597729920170921.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div></a>
+		
+		<div class="caption">
+		<h1>DUCT &amp; VACUUM</h1>
+		</div>
+		</div></div></div></div>
+				
+				
+				
+				
+			<div class="owl-controls clickable"><div class="owl-pagination"><div class="owl-page active"><span class=""></span></div><div class="owl-page"><span class=""></span></div><div class="owl-page"><span class=""></span></div><div class="owl-page"><span class=""></span></div><div class="owl-page"><span class=""></span></div></div><div class="owl-buttons"><div class="owl-prev">prev</div><div class="owl-next">next</div></div></div></div>
+
+
+	<!-- mobile banner -->
+	
+	<div id="owl-demo1_mob" class="owl-carousel owl-theme mobile_view" style="opacity: 1; display: block;">
+		
+		<div class="owl-wrapper-outer"><div class="owl-wrapper" style="width: 15190px; left: 0px; display: block; transition: all 0ms ease 0s; transform: translate3d(0px, 0px, 0px); transform-origin: 759.5px center; perspective-origin: 759.5px center;"><div class="owl-item" style="width: 1519px;"><div class="item">
+		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/hydraulic"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/public/front/images/movile-view-1.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div>
+			<div class="caption">
+			<h1>HYDRAULIC</h1>
+			</div>
+		</a>	
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">
+		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/food_and_pharma"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/public/front/images/movile-view-2.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div>
+			<div class="caption">
+			<h1>FOOD &amp; PHARMA</h1>
+			</div>
+		</a>	
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">
+		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/material_handling"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/public/front/images/movile-view-3.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div>
+			<div class="caption">
+			<h1>MATERIAL HANDLING</h1>
+			</div>
+		</a>	
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">
+		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/clamps-couplings"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/public/front/images/movile-view-4.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div>
+			<div class="caption">
+			<h1>Clamps &amp; Couplings</h1>
+			</div>
+		</a>	
+		</div></div><div class="owl-item" style="width: 1519px;"><div class="item">
+		<a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/duct_and_vaccum"><div style="background: url(&quot;https://web.archive.org/web/20200813120550if_/http://www.hosexperts.com/public/front/images/movile-view-5.jpg&quot;) no-repeat; width: 1519px; height: 698px;"></div>
+			<div class="caption">
+			<h1>DUCT &amp; VACUUM</h1>
+			</div>
+		</a>	
+		</div></div></div></div>
+
+		
+
+		
+
+		
+
+		
+	
+	<div class="owl-controls clickable"><div class="owl-pagination"><div class="owl-page active"><span class=""></span></div><div class="owl-page"><span class=""></span></div><div class="owl-page"><span class=""></span></div><div class="owl-page"><span class=""></span></div><div class="owl-page"><span class=""></span></div></div><div class="owl-buttons"><div class="owl-prev">prev</div><div class="owl-next">next</div></div></div></div>
+
+	
+	<!-- mobile banner -->
+
+<div class="scbut"><a href="javascript:;"><img src="./index_files/drag-icon.png" border="0" alt=""></a></div>
+<!------ BANNER END ------>
+</div>
+
+
+
+
+
+
+
+
+
+<div class="clr"></div>
+
+
+<div class="bg">
+<a name="top" style="position: absolute; font-size: 1px; visibility: hidden;">.</a>
+<div class="main2">
+
+<div class="scroll_area">
+<div class="main">
+
+<div class="owl-carousel1 owl-carousel owl-theme" style="opacity: 1; display: block;">
+
+							 
+			<div class="owl-wrapper-outer"><div class="owl-wrapper" style="width: 7242px; left: 0px; display: block; transition: all 800ms ease 0s; transform: translate3d(-2343px, 0px, 0px);"><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/Bauer_Coupling"><img src="./index_files/150995030520171106.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Bauer Coupling		 				 				 				</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Tornado_Steel"><img src="./index_files/150945530320171031.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Tornado Steel</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Alchemfood_200"><img src="./index_files/156751338220190903.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Alchemfood 200</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/Thor_Igienoil_SP_10C3BC"><img src="./index_files/150944816020171031.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Igienoil SP 10C3BC</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/Jumboflex_Eva_Hose"><img src="./index_files/150944727120171031.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Eva Hose</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/Jumboflex_PVC_Flexible_Hose"><img src="./index_files/150944443220171031.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>PVC Flexible Hose</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/Tubitec_Torsion_Free_Garden_Hose"><img src="./index_files/150944260620171031.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Torsion Free Garden Hose</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/hydraulic-and-industrial-hose-assemblies"><img src="./index_files/150944734820171031.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Hydraulic and Industrial Hose Assemblies</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Stainless_Steel_B_Flex_SS304_Hose"><img src="./index_files/156932005120190924.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Stainless Steel  B Flex  SS304  Hose</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_C_-_Flex_SS304"><img src="./index_files/156932008520190924.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>C - Flex SS304</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Silica_Poly"><img src="./index_files/157968836220200122.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Silica Poly</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Silica_PolyPlat"><img src="./index_files/157968844520200122.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Silica PolyPlat</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Silica_Steel"><img src="./index_files/157968847320200122.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Silica Steel</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Silica_Stella"><img src="./index_files/158044640320200130.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Silica Stella</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Silica_Fab"><img src="./index_files/157968872120200122.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Silica Fab</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Jet_Blast_1100"><img src="./index_files/158044645520200130.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Jet Blast 1100</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div><div class="owl-item" style="width: 213px;"><div class="product_listing">
+			<div class="product_listing_inner">
+			<div class="product_listing_images"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/details/HoseX_Aquafiber_SD150"><img src="./index_files/158044798320200131.png" alt=""></a></div>
+			<!--end product_images-->
+			<div class="product_listing_detail">
+			<h4>Aquafiber SD150</h4>
+			</div>
+			<!--end product_listing_detail-->
+			</div>
+			<!--end product_listing_inner-->
+			<div class="clr"></div>
+			<div class="overblack"></div>
+			</div></div></div></div>
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+				 
+			
+			
+<div class="owl-controls clickable"><div class="owl-pagination"><div class="owl-page"><span class=""></span></div><div class="owl-page"><span class=""></span></div><div class="owl-page active"><span class=""></span></div></div><div class="owl-buttons"><div class="owl-prev">prev</div><div class="owl-next">next</div></div></div></div></div>
+<div class="clr"></div>
+</div>
+
+
+
+</div>
+<div class="clr"></div>
+
+<div class="distributor_area">
+<div class="main">
+<h2>Authorized Distributors</h2>
+
+<div class="choosebox"><div class="img_one"><img src="./index_files/dist-logo1.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h1.png" alt="Hose Xperts"></div>
+</div>
+<div class="choosebox"><div class="img_one"><img src="./index_files/dist-logo2.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h2.png" alt="Hose Xperts"></div>
+</div>
+<div class="choosebox"><div class="img_one"><img src="./index_files/dist-logo3.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h3.png" alt="Hose Xperts"></div>
+</div>
+<div class="choosebox chooselast"><div class="img_one"><img src="./index_files/dist-logo4.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h4.png" alt="Hose Xperts"></div>
+</div>
+
+<div class="choosebox"><div class="img_one"><img src="./index_files/dist-logo5.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h5.png" alt="Hose Xperts"></div>
+</div>
+
+<div class="choosebox"><div class="img_one"><img src="./index_files/dist-logo6.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h6.png" alt="Hose Xperts"></div>
+</div>
+<div class="choosebox"><div class="img_one"><img src="./index_files/dist-logo7.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h7.png" alt="Hose Xperts"></div>
+</div>
+<div class="choosebox chooselast"><div class="img_one"><img src="./index_files/dist-logo8.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h8.png" alt="Hose Xperts"></div>
+</div>
+
+
+
+<div class="choosebox noborlast"><div class="img_one"><img src="./index_files/dist-logo9.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h9.png" alt="Hose Xperts"></div>
+</div>
+
+<div class="choosebox noborlast"><div class="img_one"><img src="./index_files/dist-logo10.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h10.png" alt="Hose Xperts"></div>
+</div>
+<div class="choosebox noborlast choosv_b_n"><div class="img_one"><img src="./index_files/dist-logo12.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h12.png" alt="Hose Xperts"></div>
+</div>
+<div class="choosebox noborlast chooselast choosv_b_n"><div class="img_one"><img src="./index_files/dist-logo13.png" alt="Hose Xperts"></div>
+<div class="img_two"><img src="./index_files/dist-logo-h13.png" alt="Hose Xperts"></div>
+</div>
+
+
+
+
+
+<div class="clr"></div>
+</div>
+
+<div class="clr"></div>
+</div>
+
+<div class="intro">
+<div class="main">
+ 
+<div>
+
+
+    <div id="site_topslider" class="">
+		<!-- MasterSlider -->
+		<div id="P_MS59a92fa55cfb6" class="master-slider-parent ms-parent-id-65" style="max-width: 1280px; position: relative;">
+
+			
+			<!-- MasterSlider Main -->
+			<div id="MS59a92fa55cfb6" class="master-slider ms-skin-light-2 ms-wk" style="visibility: visible; opacity: 1; margin: 0px 450px 0px 0px;"><div class="ms-container"><div class="ms-inner-controls-cont" style="max-width: 897px;"><div class="ms-view ms-basic-view ms-grab-cursor" style="width: 830px; height: 453.4px;"><div class="ms-slide-container" style="transform: translateX(0px) translateZ(0px);"><div class="ms-slide ms-sl-selected" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 0px;">
+					<div class="introimg"><img src="./index_files/150727258120171006.jpg" alt=""></div>
+					
+			</div><div class="ms-slide" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 830px;">
+					<div class="introimg"><img src="./index_files/150727265620171006.jpg" alt=""></div>
+					
+			</div><div class="ms-slide" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 1660px;">
+					<div class="introimg"><img src="./index_files/150962711520171102.jpg" alt=""></div>
+					
+			</div><div class="ms-slide" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 2490px;">
+					<div class="introimg"><img src="./index_files/150996177620171106.png" alt=""></div>
+					
+			</div><div class="ms-slide" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 3320px;">
+					<div class="introimg"><img src="./index_files/150608630620170922.jpg" alt=""></div>
+					
+			</div><div class="ms-slide" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 4150px;">
+					<div class="introimg"><img src="./index_files/150634512720170925.jpg" alt=""></div>
+					
+			</div><div class="ms-slide" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 4980px;">
+					<div class="introimg"><img src="./index_files/150608642120170922.jpg" alt=""></div>
+					
+			</div><div class="ms-slide" data-delay="3" data-fill-mode="fill" style="width: 830px; height: 453.4px; left: 5810px;">
+					<div class="introimg"><img src="./index_files/150608623220170922.jpg" alt=""></div>
+					
+			</div></div></div><div class="ms-nav-next"></div><div class="ms-nav-prev"></div><div class="ms-bullets ms-dir-h ms-ctrl-hide ms-align-bottom" style="bottom: 10px; opacity: 0; display: none; width: 128px;"><div class="ms-bullets-count"><div class="ms-bullet ms-bullet-selected" style="margin: 2.5px;"></div><div class="ms-bullet" style="margin: 2.5px;"></div><div class="ms-bullet" style="margin: 2.5px;"></div><div class="ms-bullet" style="margin: 2.5px;"></div><div class="ms-bullet" style="margin: 2.5px;"></div><div class="ms-bullet" style="margin: 2.5px;"></div><div class="ms-bullet" style="margin: 2.5px;"></div><div class="ms-bullet" style="margin: 2.5px;"></div></div></div></div></div>
+												 	
+			
+			
+									 	
+			
+			
+									 	
+			
+			
+									 	
+			
+			
+									 	
+			
+			
+									 	
+			
+			
+									 	
+			
+			
+									 	
+			
+			
+												 
+
+			<div class="ms-sbar ms-dir-h" style="top: 10px; bottom: auto;"><div class="ms-bar" style="height: 4px; background-color: rgb(61, 61, 61); width: 115.714px;"></div></div><div class="ms-slide-info ms-dir-v ms-align-right" style="right: -450px; width: 450px;"><div class="ms-info" style="opacity: 1;">
+                       <div class="aboutintro">
+                            <div class="detail">
+                            <div class="dtlboxlt"><h1> Hoses </h1>
+                            <p></p><p>For Industries such as Construction, Food, Pharma, Mining, Manufacturing, Steel, Chemical and many more.</p>
+<p></p>
+                            <div class="rd_more"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/product/category/hose">Details</a></div>
+                            </div>
+                            <div class="clr"></div>
+                            </div>
+                            <div class="clr"></div>
+                            </div>
+                    </div></div></div>
+			<!-- END MasterSlider Main -->
+
+			 
+		</div>
+		<!-- END MasterSlider -->
+
+		<script>
+		( window.MSReady = window.MSReady || [] ).push( function( $ ) {
+
+			"use strict";
+			var masterslider_cfb6 = new MasterSlider();
+
+			// slider controls
+			masterslider_cfb6.control('arrows'     ,{ autohide:false, overVideo:true  });
+			masterslider_cfb6.control('bullets'    ,{ autohide:true, overVideo:true, dir:'h', align:'bottom', space:5 , margin:10  });
+			masterslider_cfb6.control('scrollbar'  ,{ autohide:false, overVideo:true, dir:'h', inset:true, align:'top', color:'#3D3D3D' , margin:10  , width:4 });
+			masterslider_cfb6.control('slideinfo'  ,{ autohide:false, overVideo:true, dir:'v', align:'right',inset:false , margin:0  , size:450 });
+			// slider setup
+			masterslider_cfb6.setup("MS59a92fa55cfb6", {
+				width           : 897,
+				height          : 490,
+				minHeight       : 0,
+				space           : 0,
+				start           : 1,
+				grabCursor      : true,
+				swipe           : true,
+				mouse           : true,
+				keyboard        : false,
+				layout          : "boxed",
+				wheel           : false,
+				autoplay        : false,
+                instantStartLayers:false,
+				mobileBGVideo:false,
+				loop            : false,
+				shuffle         : false,
+				preload         : 0,
+				heightLimit     : true,
+				autoHeight      : false,
+				smoothHeight    : true,
+				endPause        : false,
+				overPause       : true,
+				fillMode        : "fill",
+				centerControls  : true,
+				startOnAppear   : false,
+				layersMode      : "center",
+				autofillTarget  : "",
+				hideLayers      : false,
+				fullscreenMargin: 0,
+				speed           : 20,
+				dir             : "h",
+				parallaxMode    : 'swipe',
+				view            : "basic"
+			});
+
+			
+			window.masterslider_instances = window.masterslider_instances || [];
+			window.masterslider_instances.push( masterslider_cfb6 );
+		});
+		</script>
+
+</div>  
+    
+<script type="text/javascript" src="./index_files/jquery.touchSwipe.min.js.download"></script>
+<script type="text/javascript" src="./index_files/jquery.mousewheel.min.js.download"></script>
+
+<script type="text/javascript" src="./index_files/jquery.easing.min.js(1).download"></script>
+<script type="text/javascript" src="./index_files/masterslider.min.js.download"></script>
+
+    
+</div>
+
+
+
+
+
+
+
+
+
+</div>
+<div class="clr"></div>
+</div>
+
+
+
+
+
+<div class="main2">
+<div class="intro_text">
+
+<h3>About HoseXperts</h3>
+<p></p><p>We are a family owned company incorporated in 1979, present in India with Head office in Delhi. With the intent of being a one stop solution for it’s customers for all their hose requirements, Team Hosexperts laid it’s foundation on Honesty, Transparency, Quality Assurance &amp; Customer Service. Since then, we have enhanced and upgraded ourselves from basic to develop neck to neck.</p>
+
+<div class="more"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/cmspages/page/about">Know More</a></div>
+<div class="clr"></div>
+</div>
+
+</div>
+
+
+<div class="blackover1" style="z-index:999"></div>
+<div class="blackover" style="z-index:999"></div>
+
+<div class="requestPopup" id="loginRegister" style="display:none;">
+
+<div class="forgotp">
+	<h1 style="color:#000;">Request a Call Back</h1>
+	<div class="divInput" style="font-size:14px;">
+    <div id="divFPWD">
+
+	<form action="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/home/callback" id="query" name="query" enctype="multipart/form-data" method="post" accept-charset="utf-8" novalidate="novalidate">
+	<p><input type="text" name="name" id="name" placeholder="Name*" class="input" maxlength="35" required="" aria-required="true"></p>
+
+	<p><input type="text" name="contact" id="Contact" class="input" placeholder="Contact Number*" maxlength="35" required="" aria-required="true"></p>
+
+	<p style="padding-top:10px;"><input type="submit" id="header_forgot_password" value="Submit" class="buttonCommon1"></p>
+	<div class="error_msg_div" id="header_forgotpass_error_msg" style="margin-top:5px !important; font-size:12px;"></div>
+
+	</form>
+</div>
+</div>
+</div>
+<div style="position:absolute; right:1px; top:1px;"><img src="./index_files/close.gif" alt="close" class="close1" style="cursor:pointer">
+</div>
+<div class="clr"></div>   
+</div>
+   	 
+	 
+	 
+
+<div class="enquiryPopup">
+<div style="position:absolute; right:1px; top:1px;"><img src="./index_files/close.gif" alt="close" class="close" style="cursor:pointer"></div>
+
+<h1 style="color:#000;">Enquire</h1>
+
+<form action="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/home/query" id="frmRegister" name="frmRegister" enctype="multipart/form-data" method="post" accept-charset="utf-8" novalidate="novalidate">
+<div class="rightSideDiv">
+<div id="header_signup_error_msg" class="error_msg_div" style="position:absolute; margin-top:-10px;"></div>
+
+<div class="divInput">
+ 
+<p><input type="text" name="name" placeholder="Name*" class="input" id="txt_signup_name" maxlength="35"></p>
+</div>
+
+<div class="divInput">
+ 
+<p><input type="email" class="input" name="email" placeholder="Email*" id="email" maxlength="35"></p>
+</div>
+
+<div class="divInput">
+ 
+<p><input type="text" name="contact" placeholder="Contact No*" class="input" id="contact" maxlength="12"></p>
+</div>
+
+<div class="divInput">
+ <p><input type="text" name="company" class="input" placeholder="Name of the Company*" id="companyName" maxlength="12"></p>
+</div>
+
+<div class="divInput">
+ <p><textarea name="compnyAddress" id="compnyAddress" rows="2" cols="26" class="input" placeholder="Address of the Company*"></textarea></p>
+</div>
+
+<div class="divInput">
+<p><textarea name="message" id="message" rows="3" cols="26" class="input" placeholder="Message*"></textarea></p>
+</div>
+<div class="divInput">
+      <label style="font-size:14px;">Upload File(.doc) Maximum Size 10MB</label>
+       <p><input type="file" name="resume" class="form-control form-control-lg" onchange="ValidateSize(this)"></p>
+	   <span id="vldmsg"> </span>
+</div>
+
+<input type="hidden" name="current_url" value="http://www.hosexperts.com/">
+<p><input type="submit" id="submit" value="Submit" class="buttonCommon"></p>
+</div>
+</form>
+
+<div class="clr"></div>    
+</div>
+<script>
+function ValidateSize(file) {
+        var FileSize = file.files[0].size / 1024 / 1024; // in MB
+        if (FileSize > 10) {
+            // alert('File size exceeds 2 MB');
+			 $('#vldmsg').html('<span style="color:#F00"> File size exceeds 10 MB. </span>');
+             return false;
+        } else {
+			 $('#vldmsg').html('<span style="color:#F00">  </span>');	
+        }
+    } 
+</script>
+	
+
+<div class="connect">
+<div class="main">
+<h2>Connect With Us</h2>
+
+<div class="centerbox">
+<div class="enq"><a href="javascript:;" class="enquiry_popup_link">Enquire</a></div>
+<div class="or">OR</div>
+<div class="callback"><a href="javascript:;" class="request_popup_link">Request a Call Back</a></div>
+</div>
+<div class="clr"></div>
+</div>
+<div class="clr"></div>
+</div><!-- Main Content -->
+
+<!-- Footer -->
+<!------ FOOTER START ------>
+<script>
+		var close = document.getElementsByClassName("closebtn");
+		var i;
+
+		for (i = 0; i < close.length; i++) {
+			close[i].onclick = function(){
+				var div = this.parentElement;
+				div.style.opacity = "0";
+				setTimeout(function(){ div.style.display = "none"; }, 600);
+			}
+		}
+	</script>
+
+<script>
+$(document).ready(function(){
+
+		$(".forgotbut").click(function () {
+			$(".forgotp").fadeIn("fast");
+		});
+		$(".forclose").click(function () {
+			$(".forgotp").fadeOut("fast");
+		});
+
+
+		$(".enquiry_popup_link").click(function () {
+		$(".enquiryPopup").fadeIn("fast");
+		$(".overlay").fadeIn("fast");
+		});
+		$(".close").click(function () {
+		$(".enquiryPopup").fadeOut("fast");
+		$(".overlay").fadeOut("fast");
+		});
+			
+		$(".request_popup_link").click(function () {
+			$(".requestPopup").fadeIn("fast");
+			$(".overlay1").fadeIn("fast");
+		});
+		$(".close1").click(function () {
+			$(".requestPopup").fadeOut("fast");
+			$(".overlay1").fadeOut("fast");
+		});
+
+				
+});
+
+</script>
+
+
+<!--<script type="text/javascript">
+	$(function(){
+$('.learn_less').hide();	
+$('.learn_toggle').click(function(){	
+$('.learn_less').show();
+$('.learn_more').hide();
+$('.learn_toggle').toggleClass('show');
+$('.learn_toggle_content').slideToggle();	
+});
+$('.learn_less').click(function(){
+$('.learn_less').hide();
+$('.learn_more').show();	
+	
+});
+});
+</script>-->
+<div class="footer">
+<div class="main">
+<div class="ftbox link1"><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/"><img src="./index_files/logo-bottom.png" alt=""></a></div>
+
+<div class="ftbox link2">
+<ul>
+<li class="loc">Lalit Machinery Store 64 &amp; 65, <br>
+Ajmeri Gate, Delhi - 110006, India</li>
+</ul>
+</div>
+
+
+<div class="ftbox link3"><ul>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/cmspages/page/about">About Us</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/contact">Contact Us</a></li>
+<li><a href="https://web.archive.org/web/20200813120550/http://www.hosexperts.com/cmspages/page/privacy-policy">Privacy Policy</a></li>
+</ul></div>
+
+
+
+<div class="ftbox link4">
+<div class="social">
+<ul>
+<li><a href="https://web.archive.org/web/20200813120550/https://www.facebook.com/Hosexperts-2040283055982678/" class="you"></a></li>
+<li><a href="https://web.archive.org/web/20200813120550/https://www.linkedin.com/company/Hosexperts" class="you1"></a></li>
+<li><a href="https://web.archive.org/web/20200813120550/https://plus.google.com/108448130681825772518" class="you2"></a></li>
+</ul>
+
+</div>
+</div>
+
+
+<div class="clr"></div>
+</div>
+<div class="clr"></div>
+</div>
+
+<div class="copy">
+<div class="main">
+<div class="copy_left"><p>© Copyright 2017, all rights reserved with HoseXperts, New Delhi (India)</p></div>
+<div class="clr"></div>
+</div>
+<div class="clr"></div>
+</div>
+<!------ FOOTER END ------>
+
+
+
+
+<div class="clr"></div>
+</div>
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<!--
+     FILE ARCHIVED ON 12:05:50 Aug 13, 2020 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:11:04 Mar 06, 2021.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  exclusion.robots.policy: 0.35
+  LoadShardBlock: 67.095 (3)
+  captures_list: 134.264
+  RedisCDXSource: 7.36
+  CDXLines.iter: 40.786 (3)
+  PetaboxLoader3.resolve: 45.929
+  esindex: 0.022
+  PetaboxLoader3.datanode: 87.275 (4)
+  exclusion.robots: 0.362
+  load_resource: 91.297
+--></body></html>
